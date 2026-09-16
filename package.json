@@ -14,8 +14,12 @@
 		"typescript": "^5.3.0"
 	},
 	"dependencies": {
-		"@xterm/xterm": "^5.5.0",
 		"@xterm/addon-fit": "^0.10.0",
-		"node-pty": "^1.0.0"
+		"@xterm/xterm": "^5.5.0",
+		"node-pty": "^1.1.0"
+	},
+	"allowScripts": {
+		"esbuild@0.20.2": true,
+		"node-pty@1.1.0": true
 	}
 }
